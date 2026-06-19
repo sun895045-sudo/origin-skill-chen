@@ -1,0 +1,41 @@
+project:
+  raw_transfer_dir: ""
+  output_dir: ""
+  overwrite: false
+
+dimensions:
+  L_um: [100, 10, 5]
+  W_um: [100, 500, 1000, 1500, 2000]
+
+processing:
+  scan_direction: "auto"
+  keep_segments: "selected_direction"
+  calculate_abs_id: true
+  calculate_abs_ig: true
+  calculate_gm: true
+  gm_unit: "mS"
+
+ioff_filter:
+  enabled: true
+  rule_name: "group_relative_decade_threshold"
+  decade_threshold: 0.5
+  min_curves_per_group: null
+  max_curves_per_group: null
+
+figures:
+  matlab_style: true
+  origin_style: false
+  generate_id_gm: true
+  generate_id_ig: true
+  generate_ion_by_w: true
+  generate_ion_all_l_summary: true
+
+origin:
+  enabled: false
+  use_template: true
+  template_path: ""
+  output_png: true
+  output_pdf: true
+  output_opju: true
+  line_width: 2
+

@@ -1,0 +1,18 @@
+project:
+  raw_transfer_dir: "C:/path/to/raw_transfer"
+  output_dir: "C:/path/to/output"
+
+dimensions:
+  L_um: [100, 10, 5]
+  W_um: [100, 500, 1000, 1500, 2000]
+
+figures:
+  matlab_style: true
+  origin_style: true
+  generate_ion_all_l_summary: true
+
+origin:
+  enabled: true
+  use_template: true
+  template_path: "C:/path/to/user_id_gm.otpu"
+

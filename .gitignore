@@ -1,0 +1,25 @@
+# Local data and generated results
+*.xlsx
+*.xls
+*.csv
+*.opju
+*.opj
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+
+# Local configs
+config/本次运行配置.yaml
+config/local*.yaml
+config/*私有*.yaml
+
+# MATLAB / Python / OS caches
+*.asv
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
